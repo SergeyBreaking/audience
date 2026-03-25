@@ -1,0 +1,16 @@
+aiogram==2.25.1
+SQLAlchemy==2.0.9
+pymysql
+cryptography
+openai
+asyncio
+sqlalchemy-utils
+psycopg2-binary
+requests
+PyJWT
+flask
+russian-names
+google-api-python-client
+oauth2client
+gspread
+apiclient
